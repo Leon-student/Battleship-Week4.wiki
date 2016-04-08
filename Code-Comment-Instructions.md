@@ -1,12 +1,12 @@
 ## Deployment Controller
-# Commented out code
+### Commented out code
 DrawDeployment() - 11 lines
 ## Discovery Controller
 None
 ## Ending Game Controller
 None
 ## Game Controller
-# Commented out code
+### Commented out code
 StartGame() - 1 line
 EndGame() - 1 line
 ## Game Logic
