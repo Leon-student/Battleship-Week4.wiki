@@ -1,0 +1,11 @@
+-	Ship is deployed 3 squares below where the users clicks
+-	“There is already a ship at : “ error message displays incorrect coordinates
+-	Using the random deployment button sometimes throws the “already a ship at “ error
+-	If the player or AI lands a hit they can continue to take turns without giving the other player a turn until they miss
+-	Shot counter increases when the player shoots a spot they have already fired at but does not count as a turn
+-	Game briefly freezes when the player destroys all of the AI’s ships
+-	High score name input only fits 2 characters causing it to scroll horizontally
+-	Pressing the LeftRight and UpDown buttons in the deployment screen causes the selected ship to move around (it shouldn’t move)
+-	The UpDown button is not clickable after changing to LeftRight mode
+-	Clicking in the blank spaces between the UpDown button and the Random button and between the random and the play button moves the ship approx. 3 squares below the clicked position
+-	Player’s ship deployment is not saved when entering the battle state
